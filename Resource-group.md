@@ -14,6 +14,9 @@ es buena practica poner RG al final del nombre del recursos.
 ## Uso de etiquetas.
 el uso de etiquetas ayuda a filtrar y organizar mejor los recursos. Las etiquetas le permiten asociar detalles personalizados sobre su recurso.
 
+## Resource locks
+es una configuracion que se aplica con el fin de bloquear la modificacion o eliminacion.
+
 
 
 
